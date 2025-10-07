@@ -1,6 +1,6 @@
 import React from "react";
 import { useSelector, useDispatch } from "react-redux";
-import { increment, decrement, reset } from "../features/counter/counterSlice";
+import { increment, decrement, reset } from "../app/counterSlice";
 
 export default function Counter() {
     const count = useSelector((state) => state.counter.value);

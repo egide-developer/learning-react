@@ -6,11 +6,13 @@ import Counter from './components/Counter';
 import DisplayValue from './components/DisplayValue';
 const App = () => {
     return (
-        <UserProvider>
-            <DashboardIndex />
+        <div>
             <Counter />
-            <DisplayValue />
-        </UserProvider>
+            <UserProvider>
+                <DashboardIndex />
+                <DisplayValue />
+            </UserProvider>
+        </div>
     )
 }
 
